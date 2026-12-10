@@ -10,6 +10,7 @@
   },
   "dependencies": {
     "@hookform/resolvers": "^7.0.13",
+    "libphonenumber-js": "^1.13.18",
     "lucide-react": "^1.89.0",
     "mongoose": "^9.13.4",
     "next": "16.5.1",

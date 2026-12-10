@@ -7,7 +7,7 @@ export const referralSources = ["LinkedIn", "Company Website", "Referral", "Job 
 export const aboutSchema = z.object({
   fullName: z.string().trim().min(2, "Enter at least 2 characters").max(100, "Use 100 characters or fewer"),
   email: z.string().trim().email("Enter a valid email address"),
-  phone: z.string().trim().optional().refine((v) => !v || /^\+91[0-9]{10}$/.test(v), "Use +91 followed by exactly 10 digits"),
+  phone: z.string().trim().optional().refine((v) => !v || /^\+[1-9][0-9]{6,14}$/.test(v), "Enter a valid phone number with its country code"),
   city: z.string().trim().min(1, "Enter your city"),
   portfolio: z.string().trim().optional().refine((v) => !v || /^https?:\/\/[^\s]+$/i.test(v), "Enter a valid HTTP or HTTPS URL"),
 });
